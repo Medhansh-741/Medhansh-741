@@ -12,6 +12,14 @@
 
 ## Projects
 
+### Saarthi
+
+Cited Q&A over the MP Bhumi Vikas Rules, 2012, with rule numbers, exact text, and PDF pages. First prize at Claude Impact Lab Bhopal.
+
+[![Code](assets/button-code.svg)](https://github.com/VertexFold/sarthi)
+[![YouTube demo](assets/button-youtube-demo.svg)](https://www.youtube.com/shorts/aXNzBXW7eJY)
+[![Case study](assets/button-case-study.svg)](https://medhanshk.me/projects/saarthi)
+
 ### EcoAudit
 
 Finds avoidable compute waste with rule-based software checks.
@@ -52,7 +60,7 @@ Researches Indian law and drafts legal documents with sources and explanations.
 
 ## Recognition
 
-- First Prize at Claude Impact Lab Bhopal
+- First Prize at Claude Impact Lab Bhopal for Saarthi
 - India Innovates ’26 Winner
 - Certificate of Student Excellence, Manipal University Jaipur (2026)
 
