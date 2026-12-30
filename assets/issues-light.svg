@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="94" viewBox="0 0 348 94" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+<g transform="translate(0 0)">
+<rect x=".5" y="2.5" width="168" height="87" rx="7" stroke="#d1d9e0" fill="none"/>
+<g transform="translate(16 18)" stroke="#0969da" color="#0969da" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.9"/><circle cx="8" cy="8" r="1" fill="currentColor"/></g>
+<text x="40" y="31" fill="#59636e" font-size="14" font-weight="500">Issues filed</text>
+<text x="15" y="73" fill="#1f2328" font-size="32" font-weight="600">103</text>
+</g>
+<g transform="translate(177 0)">
+<rect x=".5" y="2.5" width="168" height="87" rx="7" stroke="#d1d9e0" fill="none"/>
+<g transform="translate(16 18)" stroke="#59636e" color="#59636e" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13V3q0-2 2-2h10v13h-3M14 11H4a2 2 0 0 0-1.6 3.2M5.5 4v4"/><path d="M5 12h4v4l-2-1.5L5 16" fill="currentColor" stroke="none"/></g>
+<text x="40" y="31" fill="#59636e" font-size="14" font-weight="500">Repositories</text>
+<text x="15" y="73" fill="#1f2328" font-size="32" font-weight="600">19</text>
+</g>
+</svg>
